@@ -15,14 +15,14 @@ The skill follows the open [Agent Skills](https://agentskills.io/specification) 
 
 ## Install
 
-From GitHub (repository [RealEye-io/realeye-skills](https://github.com/RealEye-io/realeye-skills)), pick one:
+From GitHub (repository [RealEye-io/realeye-skills-public](https://github.com/RealEye-io/realeye-skills-public)), pick one:
 
 ```bash
-npx skills add RealEye-io/realeye-skills --skill attention-predictor-landing-page-benchmark          # any agent (skills CLI)
-hermes skills install RealEye-io/realeye-skills/skills/attention-predictor-landing-page-benchmark    # Hermes Agent
+npx skills add RealEye-io/realeye-skills-public --skill attention-predictor-landing-page-benchmark          # any agent (skills CLI)
+hermes skills install RealEye-io/realeye-skills-public/skills/attention-predictor-landing-page-benchmark    # Hermes Agent
 ```
 
-Claude Code: `/plugin marketplace add RealEye-io/realeye-skills`, then `/plugin install attention-predictor-landing-page-benchmark@realeye-skills`.
+Claude Code: `/plugin marketplace add RealEye-io/realeye-skills-public`, then `/plugin install attention-predictor-landing-page-benchmark@realeye-skills`.
 
 Then run the one-time setup from the installed folder: `python <skill folder>/scripts/setup.py`.
 

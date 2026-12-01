@@ -5,10 +5,10 @@ Use this skill to turn *measured* RealEye eye tracking into a decision brief for
 ## Install
 
 ```bash
-npx skills add RealEye-io/realeye-skills --skill neuromarketing-image-report
+npx skills add RealEye-io/realeye-skills-public --skill neuromarketing-image-report
 ```
 
-In Claude Code, add the `RealEye-io/realeye-skills` marketplace and install `neuromarketing-image-report@realeye-skills`. You can also copy this folder into your agent's skills directory. The supplied-file workflow needs no API token or setup script.
+In Claude Code, add the `RealEye-io/realeye-skills-public` marketplace and install `neuromarketing-image-report@realeye-skills`. You can also copy this folder into your agent's skills directory. The supplied-file workflow needs no API token or setup script.
 
 ## Use
 

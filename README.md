@@ -18,7 +18,7 @@ Replace `SKILL` with the skill's folder name from the table, e.g. `attention-pre
 **Any agent, with the [skills CLI](https://github.com/vercel-labs/skills)** (detects the agents you have and asks where to install):
 
 ```bash
-npx skills add RealEye-io/realeye-skills --skill SKILL
+npx skills add RealEye-io/realeye-skills-public --skill SKILL
 ```
 
 Add `-g` to install for all your projects, `-a <agent>` to pick the agent (for example `-a claude-code`, `-a codex`, `-a cursor`, `-a opencode`).
@@ -26,21 +26,21 @@ Add `-g` to install for all your projects, `-a <agent>` to pick the agent (for e
 **Claude Code** - this repository is a plugin marketplace with one plugin per skill:
 
 ```
-/plugin marketplace add RealEye-io/realeye-skills
+/plugin marketplace add RealEye-io/realeye-skills-public
 /plugin install SKILL@realeye-skills
 ```
 
 **Hermes Agent:**
 
 ```bash
-hermes skills install RealEye-io/realeye-skills/skills/SKILL
+hermes skills install RealEye-io/realeye-skills-public/skills/SKILL
 ```
 
 **By hand (any agent)** - download just that folder, then copy it to the agent's skills folder. Skills that ship an installer can do the copying:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/RealEye-io/realeye-skills.git
-cd realeye-skills
+git clone --depth 1 --filter=blob:none --sparse https://github.com/RealEye-io/realeye-skills-public.git
+cd realeye-skills-public
 git sparse-checkout set skills/SKILL
 python skills/SKILL/scripts/install.py --list          # if the skill has an installer: shows targets
 python skills/SKILL/scripts/install.py --agent detected --setup
