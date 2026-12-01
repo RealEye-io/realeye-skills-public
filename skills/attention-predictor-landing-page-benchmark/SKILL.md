@@ -5,7 +5,7 @@ license: MIT (code and instructions). Bundled benchmark data - see DATA-NOTICE.m
 compatibility: Any agent that can run shell commands. Python 3.9+, internet access to the target site and app.attentionpredictor.com, an Attention Predictor API token. Playwright Chromium for capture and PDF (or import screenshots from your own browser).
 metadata:
   version: "2.1.0"
-  repository: "https://github.com/RealEye-io/realeye-skills"
+  repository: "https://github.com/RealEye-io/realeye-skills-public"
   author: RealEye
   benchmark_captured: "2026-11-13 / 2026-11-16"
 ---
